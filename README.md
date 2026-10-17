@@ -18,9 +18,9 @@
 
 The public site for [Idyll](https://github.com/eoinforker/idyll), a free app that takes the short video, the algorithmic feeds and the ads out of YouTube, Instagram, Facebook, X, Snapchat, TikTok, Reddit, LinkedIn, Threads and Substack, keeps messages, search and whatever a friend sends you, and rests Discord along with them during Sleep and Focus.
 
-It is a static page, hand built, with no framework, no build step, no analytics and no cookies, plus a privacy page and a support page. Live at [idyll.day](https://idyll.day/) on GitHub Pages until the domain is bought.
+It is a static page, hand built, with no framework, no build step, no analytics and no cookies, plus a privacy page and a support page. Live at [idyll.day](https://idyll.day/) on GitHub Pages.
 
-The apps are not in any store yet, so the page says coming soon.
+The apps aren't out in any store yet (Android is in closed testing on Google Play), so the page says coming soon. Support for Idyll is a tip on Ko-fi: the Android app has no payments in it.
 
 ## The page
 
@@ -33,7 +33,7 @@ Four sections, paper first, then one loud plate, then colour, then night.
 
 <p align="center"><img src="docs/site-plate.jpg" alt="The magenta plate: the cream halftone cygnet bending to blue grains and Feed is for swans; on the right, eleven app marks printed in halftone and struck through in blue with what goes from each, Discord marked Paused for Sleep and Focus, above a cream Stays window" width="900"></p>
 
-<p align="center"><img src="docs/site-duo.jpg" alt="Focus on blue beside Sleep on night: Focus. A short break. Again., with the Focus setup screen; Phones rest at night too, with the Sleep setup screen" width="900"></p>
+<p align="center"><img src="docs/site-duo.jpg" alt="Focus on blue beside Sleep on night: Focus. A short break. Again., with Focus set up for 50 minutes and Can I stop early?; Phones rest at night too, with Sleep from 23:00 to 07:00 as a night print" width="900"></p>
 
 It works from 360 to 1920 pixels wide, honours reduced motion, and has no horizontal scroll at any width.
 
